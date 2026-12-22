@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net" agent="Draw.io" version="24.7.17">
+  <diagram id="donor-uml-demo2" name="Donor UML Class Diagram">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="app" value="&lt;i&gt;&amp;lt;&amp;lt;javafx.application&amp;gt;&amp;gt;&lt;/i&gt;&lt;br&gt;&lt;b&gt;&lt;i&gt;Application&lt;/i&gt;&lt;/b&gt;" style="swimlane;fontStyle=0;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="320" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="app_m" value="+ start(stage: Stage): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontFamily=Arial;fontSize=11;" vertex="1" parent="app">
+          <mxGeometry y="42" width="320" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dpv" value="DonorProfileView" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="160" width="320" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="dpv_a" value="- donors: ObservableList&amp;lt;Donor&amp;gt;&#xa;- idField: TextField&#xa;- nameField: TextField&#xa;- emailField: TextField&#xa;- orgField: TextField&#xa;- registerButton: Button&#xa;- updateButton: Button&#xa;- clearButton: Button&#xa;- donorTable: TableView&amp;lt;Donor&amp;gt;&#xa;- statusLabel: Label&#xa;- countLabel: Label" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;" vertex="1" parent="dpv">
+          <mxGeometry y="30" width="320" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="dpv_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="dpv">
+          <mxGeometry y="225" width="320" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="dpv_m" value="+ start(stage: Stage): void&#xa;- buildHeader(): VBox&#xa;- buildForm(): VBox&#xa;- buildTablePanel(): VBox&#xa;- handleRegister(): void&#xa;- handleUpdate(): void&#xa;- loadDonor(donor: Donor): void&#xa;- clearForm(): void&#xa;- showUpdateMode(editing: boolean): void&#xa;- findDonor(id: String): Donor&#xa;- isValidEmail(email: String): boolean&#xa;- updateCount(): void&#xa;- showSuccess(msg: String): void&#xa;- showError(msg: String): void&#xa;- showInfo(msg: String): void&#xa;- styleButton(btn: Button, hexColor: String): void&#xa;+ main(args: String[]): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;" vertex="1" parent="dpv">
+          <mxGeometry y="233" width="320" height="297" as="geometry" />
+        </mxCell>
+
+        <mxCell id="usr" value="User" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="520" y="20" width="440" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="usr_a" value="- userId: String {readOnly}&#xa;- name: String&#xa;- email: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;" vertex="1" parent="usr">
+          <mxGeometry y="30" width="440" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="usr_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="usr">
+          <mxGeometry y="92" width="440" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="usr_m" value="+ User(userId: String, name: String, email: String)&#xa;+ getUserId(): String&#xa;+ getName(): String&#xa;+ getEmail(): String&#xa;+ setName(name: String): void&#xa;+ setEmail(email: String): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;" vertex="1" parent="usr">
+          <mxGeometry y="100" width="440" height="115" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dnr" value="Donor" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="480" y="340" width="380" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dnr_a" value="- organizationName: String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;" vertex="1" parent="dnr">
+          <mxGeometry y="30" width="380" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dnr_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="dnr">
+          <mxGeometry y="60" width="380" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="dnr_m" value="+ Donor(userId: String, name: String,&#xa;        email: String, organizationName: String)&#xa;+ getOrganizationName(): String&#xa;+ setOrganizationName(organizationName: String): void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;overflow=hidden;rotatable=0;fontFamily=Arial;fontSize=11;" vertex="1" parent="dnr">
+          <mxGeometry y="68" width="380" height="82" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rec" value="&lt;b&gt;Recipient&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="890" y="340" width="110" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="note" value="&lt;i&gt;Recipient is shown in summary.&lt;br&gt;Full details are in the Part 1 group diagram.&lt;/i&gt;" style="text;html=1;align=right;verticalAlign=top;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontColor=#555555;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="510" width="240" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e_dpv_app" value="extends" style="endArrow=block;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;fontFamily=Arial;fontSize=11;fontStyle=2;" edge="1" parent="1" source="dpv" target="app">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dnr_usr" value="extends" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;fontFamily=Arial;fontSize=11;fontStyle=2;" edge="1" parent="1" source="dnr" target="usr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rec_usr" value="" style="edgeStyle=orthogonalEdgeStyle;endArrow=block;endFill=0;endSize=10;html=1;rounded=0;strokeColor=#000000;" edge="1" parent="1" source="rec" target="usr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dpv_dnr" value="manages" style="endArrow=open;endFill=0;startArrow=diamondThin;startFill=0;startSize=12;endSize=10;html=1;rounded=0;strokeColor=#000000;fontFamily=Arial;fontSize=11;fontStyle=2;" edge="1" parent="1" source="dpv" target="dnr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m_1" value="1" style="edgeLabel;html=1;align=left;verticalAlign=bottom;resizable=0;points=[];fontFamily=Arial;fontSize=11;" vertex="1" connectable="0" parent="e_dpv_dnr">
+          <mxGeometry x="-0.85" y="-1" relative="1" as="geometry"><mxPoint y="-6" as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m_many" value="0..*" style="edgeLabel;html=1;align=right;verticalAlign=bottom;resizable=0;points=[];fontFamily=Arial;fontSize=11;" vertex="1" connectable="0" parent="e_dpv_dnr">
+          <mxGeometry x="0.85" y="-1" relative="1" as="geometry"><mxPoint y="-6" as="offset" /></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
